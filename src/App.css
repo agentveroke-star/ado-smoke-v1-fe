@@ -1,0 +1,30 @@
+/* App-specific styles that override global styles if needed */
+
+/* Ensure full height layout */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Smooth transitions */
+* {
+  transition: background-color 0.3s, border-color 0.3s, transform 0.2s;
+}
+
+/* Print styles */
+@media print {
+  .hello-page {
+    background: white !important;
+  }
+  
+  .card {
+    box-shadow: none !important;
+    border: 1px solid #ddd !important;
+  }
+  
+  .refresh-button,
+  .retry-button {
+    display: none !important;
+  }
+}
